@@ -1,0 +1,165 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #edf3fa;
+    color: #222;
+}
+
+.container {
+    width: 90%;
+    max-width: 650px;
+    margin: 50px auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    color: #1e3a5f;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #777;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+}
+
+.search-box input:focus {
+    border-color: #2563eb;
+}
+
+.search-box button {
+    padding: 13px 22px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.search-box button:hover {
+    background: #1d4ed8;
+}
+
+#message {
+    text-align: center;
+    color: #dc2626;
+    margin: 10px 0;
+    min-height: 20px;
+}
+
+.weather-box {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+.weather-box h2 {
+    color: #1e3a5f;
+    font-size: 25px;
+}
+
+.weather-icon {
+    font-size: 65px;
+    margin: 15px 0;
+}
+
+#temperature {
+    color: #2563eb;
+    font-size: 45px;
+    margin-bottom: 8px;
+}
+
+#condition {
+    color: #777;
+    font-size: 17px;
+}
+
+.weather-details {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.detail-box {
+    flex: 1;
+    background: #f1f6fd;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.detail-box h3 {
+    color: #1e3a5f;
+    font-size: 21px;
+    margin-bottom: 7px;
+}
+
+.detail-box p {
+    color: #777;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    color: #888;
+    margin-top: 25px;
+    font-size: 13px;
+}
+
+@media (max-width: 500px) {
+
+    .container {
+        width: 94%;
+        margin: 30px auto;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    .search-box {
+        gap: 7px;
+    }
+
+    .search-box input {
+        min-width: 0;
+    }
+
+    .search-box button {
+        padding: 12px 15px;
+    }
+
+    .weather-box {
+        padding: 25px 12px;
+    }
+
+    .detail-box {
+        padding: 15px 8px;
+    }
+}
